@@ -1,42 +1,261 @@
-<!doctype html>
-<html lang="de">
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Masud Delschad · Cloud &amp; DevOps</title>
-<meta name="description" content="Masud Delschad, M.Sc. Informationstechnik aus Wuppertal. Cloud Specialist bei der Verbraucherzentrale NRW und DevOps Engineer bei Barmenia – Stationen, Studium und Lebenslauf.">
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Masud Delschad | Cloud &amp; DevOps</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/mediaqueries.css" />
 </head>
+
 <body>
-<header><a class="brand" href="#profil">MD<span>.</span></a>
-<nav aria-label="Hauptnavigation"><a href="#erfahrung">Erfahrung</a><a href="#studium">Studium</a><a href="#kontakt">Kontakt</a></nav></header>
-<main>
-<section id="profil">
-<div><small>Cloud &amp; DevOps · Wuppertal</small>
-<h1>Masud<br>Delschad<span>.</span></h1>
-<p>Ich habe bei Barmenia als DevOps Engineer und anschließend bei der Verbraucherzentrale NRW als Cloud Specialist gearbeitet. Mein Weg in die IT begann an der Bergischen Universität Wuppertal mit Linux-Systemen und neuronalen Netzen.</p>
-<div class="links"><a class="btn" href="https://github.com/delschadm/latex-template/releases/download/cv-masud/Masud-Delschad-CV.pdf">Lebenslauf (PDF) ↓</a><a href="mailto:delschadm@gmail.com">E-Mail schreiben ↗</a></div>
-</div>
-<img src="assets/profil-pic.jpeg" width="3024" height="4032" alt="Porträt von Masud Delschad">
-</section>
-<section id="erfahrung"><small>01 / Berufserfahrung</small>
-<article><div class="date">01.08.2025 – 28.02.2026</div><div><h2>Cloud Specialist</h2>Verbraucherzentrale NRW</div></article>
-<article><div class="date">15.11.2023 – 31.07.2025</div><div><h2>DevOps Engineer</h2>Barmenia</div></article>
-<article><div class="date">04/2021 – 09/2023</div><div><h2>Mathematik &amp; Lehre</h2>Bergische Universität Wuppertal
-<p>Im QSP-Mathe-Zentrum betreute ich Studierende einzeln und in Gruppen. Ab Oktober 2021 leitete ich auch Übungen in Mathematik A/B und Höherer Mathematik.</p></div></article>
-<article><div class="date">06/2019 – 03/2021</div><div><h2>Forschung mit Linux &amp; Deep Learning</h2>Bergische Universität Wuppertal
-<p>Als wissenschaftliche Hilfskraft richtete ich Linux-Rechner für die Forschung ein. Mit TensorFlow und Keras entwickelte und testete ich neuronale Netze.</p></div></article>
-<article><div class="date">09/2017 – 04/2019</div><div><h2>Technikkurse für Schulen</h2>Bergisches Schul-Technikum
-<p>Ich organisierte und leitete Kurse zu Programmierung, Internet der Dinge und 3D-Druck.</p></div></article>
-</section>
-<section id="studium"><small>02 / Studium · Bergische Universität Wuppertal</small>
-<article><div class="date">2019 – 2023</div><div><h2>M.Sc. Informationstechnik</h2>
-<p>Für meine Masterarbeit entwickelte und implementierte ich eine modellbasierte Regelstrategie zur Wegfindung durch ein Labyrinth auf einer beweglichen Plattform.</p>
-<p>Im Frühjahr 2020 studierte ich mit Erasmus+ an der Ömer Halisdemir Universität in Niğde, Türkei.</p></div></article>
-<article><div class="date">2014 – 2019</div><div><h2>B.Sc. Informationstechnologie</h2>
-<p>In meiner Bachelorarbeit beschäftigte ich mich mit der Projektion auf Papier in Echtzeit für Augmented Reality.</p></div></article></section>
-</main>
-<footer id="kontakt"><small>03 / Kontakt</small>
-<h2><a href="mailto:delschadm@gmail.com">delschadm@gmail.com ↗</a></h2>
-<div class="links"><a href="https://github.com/delschadm">GitHub ↗</a><a href="https://linkedin.com/in/delschadm/">LinkedIn ↗</a></div></footer>
-</body></html>
+    <nav id="desktop-nav">
+        <div class="logo">Masud Delschad</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Masud Delschad</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </div>
+        </div>
+    </nav>
+    <section id="profile">
+        <div class="section__pic-container">
+            <img src="./assets/profil-pic.jpeg" alt="Masud Delschad profile picture" />
+        </div>
+        <div class="section__text">
+            <p class="section__text__p1">Hello, I'm</p>
+            <h1 class="title">Masud Delschad</h1>
+            <p class="section__text__p2">Cloud Specialist &amp; DevOps Engineer</p>
+            <div class="btn-container">
+                <button class="btn btn-color-2" onclick="window.open('https://github.com/delschadm/latex-template/releases/download/cv-masud/Masud-Delschad-CV.pdf')">
+                    Download CV
+                </button>
+                <button class="btn btn-color-1" onclick="location.href='mailto:delschadm@gmail.com'">
+                    Contact Info
+                </button>
+            </div>
+            <div id="socials-container">
+                <img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon"
+                    onclick="location.href='https://linkedin.com/in/delschadm/'" />
+                <img src="./assets/github.png" alt="My Github profile" class="icon"
+                    onclick="location.href='https://github.com/delschadm'" />
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <p class="section__text__p1">Get To Know More</p>
+        <h1 class="title">About Me</h1>
+        <div class="section-container">
+            <div class="section__pic-container">
+                <img src="./assets/profil-pic.jpeg" alt="Profile picture" class="about-pic" />
+            </div>
+            <div class="about-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <img src="./assets/experience.png" alt="Experience icon" class="icon" />
+                        <h3>Experience</h3>
+                        <p>2+ years<br />Cloud &amp; DevOps</p>
+                    </div>
+                    <div class="details-container">
+                        <img src="./assets/education.png" alt="Education icon" class="icon" />
+                        <h3>Education</h3>
+                        <p>M.Sc. Information Engineering<br />University of Wuppertal</p>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p>
+                        I worked as a DevOps Engineer at Barmenia from November 2023 to July 2025
+                        and as a Cloud Specialist at Verbraucherzentrale NRW from August 2025 to February 2026.
+                        At the University of Wuppertal, I set up Linux systems for research, trained and evaluated
+                        neural networks with TensorFlow and Keras, and taught mathematics tutorials.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'" />
+    </section>
+    <section id="experience">
+        <p class="section__text__p1">Explore My</p>
+        <h1 class="title">Experience</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Systems &amp; Software</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>Linux</h3>
+                                <p>Research systems</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>Windows</h3>
+                                <p>Operating system</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>Python</h3>
+                                <p>Programming</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>C++</h3>
+                                <p>Programming</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>GitHub Actions</h3>
+                                <p>CV builds</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>LaTeX</h3>
+                                <p>Typesetting</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Research &amp; Teaching</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>TensorFlow</h3>
+                                <p>Deep learning</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>Keras</h3>
+                                <p>Neural networks</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>Mathematics</h3>
+                                <p>Tutorials</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
+                            <div>
+                                <h3>IoT</h3>
+                                <p>Workshops</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
+    </section>
+    <section id="projects">
+        <p class="section__text__p1">Explore My Selected</p>
+        <h1 class="title">Projects</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <img src="./assets/work-1.svg" alt="" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">Maze Navigation</h2>
+                    <p>For my master’s thesis, I developed a model-based controller for navigation through a maze on a moving platform.</p>
+                    <br />
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/delschadm/latex-template/releases/download/cv-masud/Masud-Delschad-CV-EN.pdf'">View CV</button>
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='mailto:delschadm@gmail.com?subject=Maze%20Navigation'">Ask me</button>
+                    </div>
+                </div>
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <img src="./assets/work-2.svg" alt="" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">Augmented Reality</h2>
+                    <p>My bachelor’s thesis explored real-time projection onto paper for augmented reality applications.</p>
+                    <br />
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/delschadm/latex-template/releases/download/cv-masud/Masud-Delschad-CV-EN.pdf'">View CV</button>
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='mailto:delschadm@gmail.com?subject=Augmented%20Reality'">Ask me</button>
+                    </div>
+                </div>
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <img src="./assets/work-3.svg" alt="" class="project-img" />
+                    </div>
+                    <h2 class="experience-sub-title project-title">Automated CV</h2>
+                    <p>GitHub Actions builds my German and English CVs from LaTeX and publishes both PDFs on GitHub.</p>
+                    <br />
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/delschadm/latex-template/tree/cv_masud'">GitHub</button>
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/delschadm/latex-template/releases/download/cv-masud/Masud-Delschad-CV-EN.pdf'">English PDF</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
+    </section>
+    <section id="contact">
+        <p class="section__text__p1">Get in Touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+                <p><a href="mailto:delschadm@gmail.com">delschadm@gmail.com</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
+                <p><a href="https://linkedin.com/in/delschadm/">LinkedIn</a></p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <p>Copyright &#169; 2026 Masud Delschad. All Rights Reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
